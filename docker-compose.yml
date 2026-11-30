@@ -5,7 +5,7 @@ services:
       - "3000:3000"
     environment:
       - PORT=3000
-      - GATEWAY_URL=${GATEWAY_URL:-https://REPLACE-WITH-DEPLOYED-URL}
+      - GATEWAY_URL=${GATEWAY_URL:-https://nuskha-qlb0.onrender.com}
       - GEMINI_API_KEY=${GEMINI_API_KEY:-}
       - GEMINI_API_KEYS=${GEMINI_API_KEYS:-}
       - GEMINI_TEXT_MODEL=${GEMINI_TEXT_MODEL:-}

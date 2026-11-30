@@ -18,7 +18,7 @@ async function checkGateway(timeoutMs) {
   if (!config.gatewayUrl) return null;
   try {
     const res = await fetch(`${config.gatewayUrl}/api/health`, {
-      headers: { "X-Client": `dnkb-local/${config.version}` },
+      headers: { "X-Client": `nuskha-local/${config.version}` },
       signal: AbortSignal.timeout(timeoutMs),
     });
     if (!res.ok) return null;

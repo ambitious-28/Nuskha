@@ -33,7 +33,7 @@ async function transcribe(wav, languages) {
       audio: wav.toString("base64"),
       language: languages,
       context: {
-        app: { name: "Doctor Ne Kya Bola", type: "other" },
+        app: { name: "Nuskha", type: "other" },
         dictionary_context: DICTIONARY,
       },
     }),

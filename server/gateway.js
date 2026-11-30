@@ -18,7 +18,7 @@ async function forward(req, res) {
   try {
     upstream = await fetch(`${config.gatewayUrl}/api${req.path}`, {
       method: "POST",
-      headers: { "Content-Type": "application/json", "X-Client": `dnkb-local/${config.version}` },
+      headers: { "Content-Type": "application/json", "X-Client": `nuskha-local/${config.version}` },
       body: JSON.stringify(req.body || {}),
       signal: AbortSignal.timeout(TIMEOUT_MS),
     });

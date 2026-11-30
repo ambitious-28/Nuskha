@@ -1,4 +1,4 @@
-// Doctor Ne Kya Bola — server entry point.
+// Nuskha — server entry point.
 // Serves the landing page (/), the web chat (/chat) and the JSON API (/api/*).
 const path = require("path");
 const express = require("express");
@@ -143,5 +143,5 @@ app.use((err, req, res, next) => {
 });
 
 app.listen(config.port, () => {
-  console.log(`Doctor Ne Kya Bola v${config.version} listening on http://localhost:${config.port}`);
+  console.log(`Nuskha v${config.version} listening on http://localhost:${config.port}`);
 });

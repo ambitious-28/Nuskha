@@ -1,5 +1,5 @@
 {
-  "name": "doctor-ne-kya-bola",
+  "name": "nuskha",
   "version": "1.0.0",
   "description": "A voice assistant that turns a doctor's consultation into a voice note in the patient's own language.",
   "main": "server/index.js",
