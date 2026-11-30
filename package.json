@@ -1,0 +1,25 @@
+{
+  "name": "doctor-ne-kya-bola",
+  "version": "1.0.0",
+  "description": "A voice assistant that turns a doctor's consultation into a voice note in the patient's own language.",
+  "main": "server/index.js",
+  "type": "commonjs",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "generate-samples": "node scripts/generate-samples.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.5",
+    "qrcode": "^1.5.4",
+    "twilio": "^6.3.1"
+  },
+  "license": "MIT"
+}

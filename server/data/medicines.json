@@ -1,0 +1,30 @@
+{
+  "medicines": [
+    "Augmentin", "Augmentin 625", "Moxikind CV", "Clavam", "Amoxicillin", "Azithral", "Azee", "Azithromycin",
+    "Zifi", "Taxim O", "Cifran", "Ciprofloxacin", "Oflox", "Norflox", "Metrogyl",
+    "Pan D", "Pan 40", "Pantop", "Pantocid", "Pantoprazole", "Rantac", "Omez", "Razo",
+    "Dolo 650", "Crocin", "Calpol", "Paracetamol", "Combiflam", "Brufen", "Ibuprofen", "Zerodol", "Voveran",
+    "Meftal Spas", "Cyclopam", "Buscopan", "Ondem", "Ondansetron", "Emeset", "Domstal", "Digene", "Gelusil",
+    "Cremaffin", "Dulcolax", "ORS", "Electral", "Sporlac",
+    "Allegra", "Cetzine", "Cetirizine", "Okacet", "Levocet", "Montair LC", "Ascoril", "Benadryl", "Grilinctus",
+    "Asthalin", "Budecort", "Deriphyllin",
+    "Metformin", "Glycomet", "Glimisave", "Janumet", "Telma", "Telmikind", "Amlong", "Amlodipine", "Stamlo",
+    "Losar", "Atorva", "Rosuvas", "Ecosprin", "Clopilet", "Thyronorm", "Eltroxin",
+    "Shelcal", "Calcimax", "Becosules", "Neurobion Forte", "Zincovit", "Limcee", "Folvite", "Livogen",
+    "Dexorange", "Uprise D3"
+  ],
+  "shorthand": {
+    "OD": "1/day",
+    "BD": "2/day",
+    "TDS": "3/day",
+    "QID": "4/day",
+    "SOS": "when needed",
+    "HS": "bedtime",
+    "AC": "before food",
+    "PC": "after food",
+    "stat": "immediately",
+    "tab": "tablet",
+    "cap": "capsule",
+    "syp": "syrup"
+  }
+}

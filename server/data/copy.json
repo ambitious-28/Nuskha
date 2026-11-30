@@ -1,0 +1,76 @@
+{
+  "lines": {
+    "greeting": {
+      "hi": "Namaste! Doctor ki anumati lekar unki baat record kijiye, aur dawaiyon ke naam bolkar batane ko kahiye.",
+      "en": "Hello! With the doctor's permission, record what they say, and ask them to say the medicine names out loud."
+    },
+    "received": {
+      "hi": "Mil gaya, samajh raha hoon.",
+      "en": "Got it, I'm understanding it now."
+    },
+    "retry": {
+      "hi": "Awaaz saaf nahi aayi. Doctor sahab se dawaiyon ke naam dobara bulwa lijiye.",
+      "en": "I couldn't hear it clearly. Please ask the doctor to say the medicine names again."
+    },
+    "low_confidence": {
+      "hi": "Ek dawai ka naam saaf nahi suna. Dawai lene ke baad patte ki photo bhejiye, main mila doonga.",
+      "en": "I didn't catch one medicine name clearly. After buying it, send a photo of the strip and I'll check it."
+    },
+    "send_strip": {
+      "hi": "Dawai lene ke baad patte ki photo bhejiye, main mila doonga.",
+      "en": "After buying your medicines, send a photo of the strips and I'll check them."
+    },
+    "not_covered": {
+      "hi": "Ye doctor ne nahi bataya. Kripya doctor ya pharmacist se poochiye.",
+      "en": "The doctor didn't say this. Please ask your doctor or pharmacist."
+    },
+    "emergency": {
+      "hi": "Abhi 108 par call kijiye.",
+      "en": "Call 108 right now."
+    },
+    "strip_mismatch": {
+      "hi": "Ye dawai doctor ne nahi batayi. Pharmacist se confirm kijiye.",
+      "en": "The doctor didn't mention this medicine. Please confirm with the pharmacist."
+    },
+    "handwritten_unreadable": {
+      "hi": "Parchi saaf nahi padh paaya. Dawai ke patte ki photo bhejiye.",
+      "en": "I couldn't read the prescription clearly. Please send a photo of the medicine strip."
+    },
+    "photo_unclear": {
+      "hi": "Photo mein dawai ka naam nahi dikh raha. Patte ka naam wala hissa saaf photo mein bhejiye.",
+      "en": "I can't see a medicine name in the photo. Please send a clear photo of the name on the strip."
+    },
+    "no_consultation": {
+      "hi": "Pehle doctor ki baat record karke bhejiye, phir main aapke sawaal ka jawab doonga.",
+      "en": "First send me the doctor's recording, then I can answer your questions."
+    },
+    "ask_again": {
+      "hi": "Theek hai, apna sawaal dobara boliye.",
+      "en": "Okay, please ask your question again."
+    },
+    "new_consultation_confirm": {
+      "hi": "Kya ye naya consultation hai? Haan ya nahi boliye.",
+      "en": "Is this a new consultation? Say yes or no."
+    },
+    "reminder": {
+      "hi": "Kal doctor ko dikhane jaana hai. Parchi aur dawaiyan saath le jaiye.",
+      "en": "You have a doctor's visit tomorrow. Take your prescription and medicines with you."
+    },
+    "deleted": {
+      "hi": "Aapka sara data mita diya gaya hai.",
+      "en": "All your data has been deleted."
+    },
+    "busy": {
+      "hi": "Abhi thodi dikkat hai, kripya ek minute baad dobara bhejiye.",
+      "en": "Something went wrong. Please try again in a minute."
+    },
+    "daily_limit": {
+      "hi": "Aaj ki free seema poori ho gayi. Kripya website par web chat try kijiye.",
+      "en": "Today's free limit is used up. Please try the web chat on our website."
+    },
+    "ask_question": {
+      "hi": "Kuch poochna ho toh mic dabakar boliye.",
+      "en": "If you have a question, press the mic and ask."
+    }
+  }
+}

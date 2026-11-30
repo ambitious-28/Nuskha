@@ -1,0 +1,26 @@
+{
+  "imageSha256": "67d8dcd8f088430badcd5c6403dd8e28e3ef9810b8ff617f74370115ff06ed44",
+  "read": {
+    "photo_type": "medicine_box",
+    "readable": true,
+    "names_read": [
+      "Azithral Liquid 100"
+    ]
+  },
+  "photoType": "medicine_box",
+  "namesRead": [
+    "Azithral Liquid 100"
+  ],
+  "matched": [],
+  "unmatched": [
+    "Azithral Liquid 100"
+  ],
+  "allMatch": false,
+  "warning": true,
+  "reply": {
+    "text": "Azithral Liquid 100: Ye dawai doctor ne nahi batayi. Pharmacist se confirm kijiye.",
+    "text_en": "Azithral Liquid 100: The doctor didn't mention this medicine. Please confirm with the pharmacist.",
+    "audioUrl": "/audio/hi/strip-wrong.mp3"
+  },
+  "source": "sample"
+}

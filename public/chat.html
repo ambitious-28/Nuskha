@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#075E54">
+  <title>Nuskha · Chat</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/chat.css">
+</head>
+<body>
+  <div class="phone">
+    <header class="chat-header">
+      <a class="icon-btn" href="/" aria-label="Back to home">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+      </a>
+      <div class="avatar" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" d="M6 3v6a5 5 0 0 0 10 0V3M11 14v2a4 4 0 0 0 8 0v-2"/><circle cx="19" cy="12" r="2" fill="#fff"/></svg>
+      </div>
+      <div class="title-block">
+        <h1>Nuskha</h1>
+        <p class="subtitle">voice assistant · online</p>
+      </div>
+      <button class="mode-badge" id="modeBadge" type="button" aria-describedby="modeTip">
+        <span class="dot"></span><span class="label">…</span>
+        <span class="tooltip" role="tooltip" id="modeTip"></span>
+      </button>
+      <button class="lang-chip" id="langChip" type="button" aria-haspopup="menu" aria-expanded="false">हिंदी ▾</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Menu" aria-haspopup="menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="5" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="19" r="2" fill="currentColor"/></svg>
+      </button>
+      <div class="popup-menu" id="langMenu" role="menu" hidden></div>
+      <div class="popup-menu" id="mainMenu" role="menu" hidden></div>
+    </header>
+
+    <main class="messages" id="messages" aria-live="polite" aria-label="Chat messages"></main>
+
+    <footer class="input-bar" id="inputBar">
+      <div class="compose" id="compose">
+        <button class="icon-btn attach" id="attachBtn" type="button" aria-label="Send a photo">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zM9 2 7.17 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-3.17L15 2H9zm3 15a5 5 0 1 1 0-10 5 5 0 0 1 0 10z"/></svg>
+        </button>
+        <input class="text-input" id="textInput" type="text" placeholder="Type a message" autocomplete="off" aria-label="Type a message">
+        <input type="file" id="fileInput" accept="image/*" hidden>
+      </div>
+      <div class="recording" id="recordingBar" hidden>
+        <button class="cancel-btn" id="cancelRecBtn" type="button">Cancel</button>
+        <span class="rec-dot" aria-hidden="true"></span>
+        <span class="rec-timer" id="recTimer">0:00</span>
+        <span class="rec-hint" id="recHint">Tap to stop · Cancel</span>
+      </div>
+      <button class="mic-btn" id="micBtn" type="button" aria-label="Record voice message">
+        <svg class="mic-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
+        <svg class="send-icon" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M2 21 23 12 2 3v7l15 2-15 2z"/></svg>
+        <svg class="stop-icon" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg>
+      </button>
+    </footer>
+
+    <div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+    <section class="sheet" id="waSheet" role="dialog" aria-modal="true" aria-labelledby="waTitle" hidden></section>
+  </div>
+
+  <script type="module" src="/js/chat.js"></script>
+</body>
+</html>

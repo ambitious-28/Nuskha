@@ -1,0 +1,10 @@
+node_modules
+.env
+.env.*
+!.env.example
+tmp
+.git
+*.log
+CLAUDE.md
+PROGRESS.md
+.claude

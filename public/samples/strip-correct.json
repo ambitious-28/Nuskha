@@ -1,0 +1,35 @@
+{
+  "imageSha256": "fba2e6c76272d90c96ce316417617619959a2ad0c476aefda52f243ff5f046de",
+  "read": {
+    "photo_type": "medicine_strip",
+    "readable": true,
+    "names_read": [
+      "AUGMENTIN 625 DUO",
+      "PAN-D"
+    ]
+  },
+  "photoType": "medicine_strip",
+  "namesRead": [
+    "AUGMENTIN 625 DUO",
+    "PAN-D"
+  ],
+  "matched": [
+    {
+      "read": "AUGMENTIN 625 DUO",
+      "prescribed": "Augmentin 625"
+    },
+    {
+      "read": "PAN-D",
+      "prescribed": "Pan D"
+    }
+  ],
+  "unmatched": [],
+  "allMatch": true,
+  "warning": false,
+  "reply": {
+    "text": "Ye dawaiyan sahi hain. Augmentin 625 — din mein 2 baar, khaane ke baad. Pan D — subah, khaane se pehle.",
+    "text_en": "These medicines are correct. Augmentin 625 — 2 times a day, after food. Pan D — morning, before food.",
+    "audioUrl": "/audio/hi/strip-correct.mp3"
+  },
+  "source": "sample"
+}

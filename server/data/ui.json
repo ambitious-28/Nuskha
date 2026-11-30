@@ -1,0 +1,188 @@
+{
+  "ui": {
+    "hi": {
+      "badge": {
+        "direct": {
+          "label": "Live AI",
+          "tooltip": "Is server par asli AI chal raha hai."
+        },
+        "gateway": {
+          "label": "Live AI (hamare server se)",
+          "tooltip": "Koi key nahi chahiye: app hamare hosted AI ka istemaal kar raha hai."
+        },
+        "offline": {
+          "label": "Offline demo",
+          "tooltip": "Hamara AI server abhi nahi mil raha, isliye recorded sample dikh raha hai. Chrome/Edge mein mic phir bhi chalta hai."
+        }
+      },
+      "subtitle": "awaaz sahayak · online",
+      "today": "AAJ",
+      "placeholder": "Sandesh likhiye",
+      "cancel": "Radd karein",
+      "recordHint": "Rokne ke liye mic dabaiye",
+      "disclaimer": "Ye app doctor ki salah ka vikalp nahi hai. Sirf doctor ki kahi baat dohrata hai.",
+      "chips": {
+        "sample": "▶️ Sample consultation chalaiye",
+        "record": "🎙️ Apni recording kijiye",
+        "language": "🌐 Bhasha badliye",
+        "recordAgain": "🎙️ Dobara record kijiye",
+        "stripCorrect": "📷 Sample patta: sahi dawai",
+        "stripWrong": "📷 Sample patta: galat dawai",
+        "ownPhoto": "📷 Apni photo bhejiye",
+        "qFood": "❓ Badi goli khaane se pehle ya baad?",
+        "qDays": "❓ Kitne din leni hai?",
+        "qStop": "❓ Kya dawai band kar doon?",
+        "reminder": "⏰ Reminder abhi bhejiye",
+        "yes": "✅ Haan",
+        "no": "❌ Nahi"
+      },
+      "menu": {
+        "newConsultation": "Naya consultation",
+        "reminder": "Reminder abhi bhejiye",
+        "delete": "Mera data mitaiye",
+        "whatsapp": "WhatsApp par try kijiye"
+      },
+      "typing": {
+        "listening": "sun raha hoon…",
+        "recording": "voice note bana raha hoon…",
+        "understanding": "samajh raha hoon…"
+      },
+      "tipBrowser": "Tip: Chrome ya Edge mein mic sabse achha chalta hai.",
+      "tipRecord": "Doctor ki tarah boliye, jaise: 'Augmentin 625 twice a day after food, five days'.",
+      "micDenied": "Mic ki permission nahi mili. Browser ke address bar mein 🔒 par click karke microphone allow kijiye. Tab tak aap neeche type bhi kar sakte hain.",
+      "recordingTooShort": "Recording bahut chhoti thi. Mic dabakar dobara boliye.",
+      "recordingAutoStopped": "Recording 6 minute tak hi ho sakti hai, isliye rok di gayi.",
+      "askNow": "Ab boliye 🎙️",
+      "busyFallback": "Live AI abhi busy hai, demo data dikha raha hoon.",
+      "dailyLimitFallback": "Aaj ki free seema poori ho gayi, demo data dikha raha hoon.",
+      "offlineOwnRecording": "Live AI abhi offline hai, isliye main sample consultation se dikha raha hoon.",
+      "offlineOwnPhoto": "Live AI offline hai — photo check ke liye sample photos try kijiye.",
+      "noOfflineVoice": "Is browser mein offline voice nahi chalti — Chrome/Edge use kijiye, ya type kijiye.",
+      "deviceVoice": "🔈 phone ki awaaz",
+      "cardTitle": "Dawaiyon ki list 💊",
+      "call108": "📞 108 par call kijiye",
+      "languageChanged": "Bhasha badal di gayi: ",
+      "errors": {
+        "audio_too_short": "Recording bahut chhoti thi. Mic dabakar dobara boliye.",
+        "audio_too_long": "Recording 6 minute se lambi hai. Chhoti recording bhejiye.",
+        "image_too_large": "Photo bahut badi hai. 5 MB se chhoti photo bhejiye.",
+        "bad_image": "Ye photo khul nahi payi. Dusri photo bhejiye.",
+        "bad_audio": "Ye recording chal nahi payi. Dobara record kijiye."
+      },
+      "whatsapp": {
+        "title": "WhatsApp par try kijiye",
+        "intro": "Is number par ye message bhejiye:",
+        "open": "WhatsApp kholiye",
+        "copy": "Copy",
+        "copied": "Copy ho gaya ✓",
+        "note": "Free trial number — seemit messages. Web chat ka koi limit nahi.",
+        "banner": "📱 WhatsApp par bhi try kijiye →",
+        "soonTitle": "WhatsApp par jald aa raha hai",
+        "soonCta": "Web chat try kijiye →",
+        "soonReason": "Mareez ki jaankari ke liye verified WhatsApp Business sender chahiye — shared sandbox number nahi."
+      }
+    },
+    "en": {
+      "badge": {
+        "direct": {
+          "label": "Live AI",
+          "tooltip": "Using real AI on this server."
+        },
+        "gateway": {
+          "label": "Live AI (via our server)",
+          "tooltip": "No keys needed: your app is using our hosted AI."
+        },
+        "offline": {
+          "label": "Offline demo",
+          "tooltip": "Our AI server isn't reachable, so this shows a recorded sample. Mic still works in Chrome/Edge."
+        }
+      },
+      "subtitle": "voice assistant · online",
+      "today": "TODAY",
+      "placeholder": "Type a message",
+      "cancel": "Cancel",
+      "recordHint": "Tap the mic to stop",
+      "disclaimer": "Not medical advice. Repeats only what your doctor said.",
+      "chips": {
+        "sample": "▶️ Use sample consultation",
+        "record": "🎙️ Record your own",
+        "language": "🌐 Change language",
+        "recordAgain": "🎙️ Record again",
+        "stripCorrect": "📷 Sample strip: right medicine",
+        "stripWrong": "📷 Sample strip: wrong medicine",
+        "ownPhoto": "📷 Send your own photo",
+        "qFood": "❓ Is the big tablet before or after food?",
+        "qDays": "❓ For how many days?",
+        "qStop": "❓ Can I stop the medicine?",
+        "reminder": "⏰ Send reminder now",
+        "yes": "✅ Yes",
+        "no": "❌ No"
+      },
+      "menu": {
+        "newConsultation": "New consultation",
+        "reminder": "Send reminder now",
+        "delete": "Delete my data",
+        "whatsapp": "Try on WhatsApp"
+      },
+      "typing": {
+        "listening": "listening…",
+        "recording": "recording a voice note…",
+        "understanding": "understanding…"
+      },
+      "tipBrowser": "Tip: the mic works best in Chrome or Edge.",
+      "tipRecord": "Speak like the doctor, for example: 'Augmentin 625 twice a day after food, five days'.",
+      "micDenied": "Microphone permission was not given. Click the 🔒 in the browser's address bar and allow the microphone. Meanwhile you can type below.",
+      "recordingTooShort": "The recording was too short. Press the mic and speak again.",
+      "recordingAutoStopped": "Recordings can be at most 6 minutes, so it was stopped.",
+      "askNow": "Now say it 🎙️",
+      "busyFallback": "Live AI is busy right now, showing demo data.",
+      "dailyLimitFallback": "Today's free limit is used up, showing demo data.",
+      "offlineOwnRecording": "Live AI is offline right now, so I'm showing the sample consultation.",
+      "offlineOwnPhoto": "Live AI is offline — try the sample photos to see the check.",
+      "noOfflineVoice": "Offline voice doesn't work in this browser — use Chrome/Edge, or type.",
+      "deviceVoice": "🔈 device voice",
+      "cardTitle": "Your medicines 💊",
+      "call108": "📞 Call 108",
+      "languageChanged": "Language changed: ",
+      "errors": {
+        "audio_too_short": "The recording was too short. Press the mic and speak again.",
+        "audio_too_long": "The recording is longer than 6 minutes. Please send a shorter one.",
+        "image_too_large": "The photo is too large. Please send one smaller than 5 MB.",
+        "bad_image": "This photo couldn't be opened. Please send another one.",
+        "bad_audio": "This recording couldn't be played. Please record again."
+      },
+      "whatsapp": {
+        "title": "Try it on WhatsApp",
+        "intro": "Send this message to the number:",
+        "open": "Open WhatsApp",
+        "copy": "Copy",
+        "copied": "Copied ✓",
+        "note": "Free trial number — limited messages. The web chat has no limit.",
+        "banner": "📱 Also try it on WhatsApp →",
+        "soonTitle": "Coming soon on WhatsApp",
+        "soonCta": "Try the web chat →",
+        "soonReason": "Patient data needs a verified WhatsApp Business sender — not a shared sandbox number."
+      }
+    }
+  },
+  "card": {
+    "hi": {
+      "after": "🍽️➡️ khaane ke baad",
+      "before": "🍽️⬅️ khaane se pehle",
+      "sos": "🤒 zaroorat par",
+      "days": "🗓️ {n} din",
+      "unclear": "(naam saaf nahi suna)",
+      "followUpDate": "📅 Dobara dikhana: {date} ({n} din baad)",
+      "followUpWhen": "📅 Dobara dikhana: {when}"
+    },
+    "en": {
+      "after": "🍽️➡️ after food",
+      "before": "🍽️⬅️ before food",
+      "sos": "🤒 when needed",
+      "days": "🗓️ {n} days",
+      "unclear": "(name unclear)",
+      "followUpDate": "📅 Follow-up: {date} (in {n} days)",
+      "followUpWhen": "📅 Follow-up: {when}"
+    }
+  }
+}

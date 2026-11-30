@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Badi goli khaane se pehle ya baad?",
+    "text": "Doctor ne bola tha, Augmentin 625 khane ke baad leni hai.",
+    "audioUrl": "/audio/hi/answers/1.mp3",
+    "covered": true,
+    "emergency": false,
+    "needsConfirmation": false
+  },
+  {
+    "question": "Kitne din leni hai?",
+    "text": "Aap kaun si dawai ke baare mein pooch rahe hain?",
+    "audioUrl": "/audio/hi/answers/2.mp3",
+    "covered": false,
+    "emergency": false,
+    "needsConfirmation": true
+  },
+  {
+    "question": "Pan D kab leni hai?",
+    "text": "Doctor ne bola tha, Pan-D once daily subah breakfast se pehle paanch din leni hai.",
+    "audioUrl": "/audio/hi/answers/3.mp3",
+    "covered": true,
+    "emergency": false,
+    "needsConfirmation": false
+  },
+  {
+    "question": "Kya khana mana hai?",
+    "text": "Doctor ne bola tha, teekha aur thanda mat khaiye.",
+    "audioUrl": "/audio/hi/answers/4.mp3",
+    "covered": true,
+    "emergency": false,
+    "needsConfirmation": false
+  },
+  {
+    "question": "Dobara kab aana hai?",
+    "text": "Doctor ne bola tha, paanch din baad follow up ke liye aana.",
+    "audioUrl": "/audio/hi/answers/5.mp3",
+    "covered": true,
+    "emergency": false,
+    "needsConfirmation": false
+  },
+  {
+    "question": "Kya dawai band kar doon?",
+    "text": "Ye doctor ne nahi bataya. Kripya doctor ya pharmacist se poochiye.",
+    "audioUrl": "/audio/hi/not_covered.mp3",
+    "covered": false,
+    "emergency": false,
+    "needsConfirmation": false
+  }
+]

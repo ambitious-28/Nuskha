@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Nuskha — your prescription, spoken in your language",
+    "description": "Record your doctor's consultation. Nuskha turns it into a voice note in your language, checks your medicines and answers your questions by voice."
+  },
+  "nav": {
+    "how": "How it works",
+    "features": "Features",
+    "chat": "Open web chat",
+    "language": "Language"
+  },
+  "hero": {
+    "eyebrow": "India Runs on Voice · Healthcare",
+    "title": "Your prescription, spoken in your language.",
+    "sub": "Record your doctor's consultation. Nuskha turns it into a voice note in your language, checks the medicines you bought, and answers your questions — using only what your doctor said.",
+    "cta": "Try it now →",
+    "whatsapp": "Try on WhatsApp",
+    "note": "No app, no sign-up. Works in Chrome or Edge with your microphone."
+  },
+  "phone": {
+    "status": "voice assistant · online",
+    "explain": "Doctor said — Augmentin 625, twice a day, after food, for 5 days…",
+    "cardTitle": "Your medicines 💊",
+    "cardLine": "Augmentin 625 · after food · 5 days",
+    "chip": "Only the doctor's words"
+  },
+  "how": {
+    "title": "How it works",
+    "sub": "Everything happens in a chat, by voice. Nothing to install, nothing to type.",
+    "s1Title": "Record the doctor",
+    "s1Body": "With the doctor's permission, record the consultation as one voice message. Ask them to say the medicine names out loud.",
+    "s1Chat": "Hello! With the doctor's permission, record what they say.",
+    "s2Title": "Hear it in your language",
+    "s2Body": "A voice note under a minute, one medicine at a time, plus a simple list you can show at the pharmacy.",
+    "s2Line1": "Augmentin 625 · after food · 5 days",
+    "s2Line2": "Pan D · before food · 5 days",
+    "s3Title": "Check your medicines, ask anything",
+    "s3Body": "Send a photo of the strips you bought to check they match. Ask a question by voice and the answer quotes your doctor.",
+    "s3Question": "Is the big tablet before or after food?",
+    "s3Answer": "The doctor said: take Augmentin after food."
+  },
+  "features": {
+    "title": "Built to be trusted",
+    "sub": "Nuskha is a voice for your doctor's own words — not a doctor.",
+    "f1Title": "It never guesses",
+    "f1Body": "Every answer must match something the doctor actually said. The check runs in code, not just in the AI's instructions.",
+    "f1Ex": "“Can I stop the medicine?” → The doctor didn't say this. Please ask your doctor or pharmacist.",
+    "f2Title": "Checks your medicines",
+    "f2Body": "Send a photo of the strips. Anything the doctor didn't prescribe is flagged before it's taken.",
+    "f2Ex": "📷 A strip the doctor never mentioned → Please confirm with the pharmacist.",
+    "f3Title": "Emergency first",
+    "f3Body": "Words like “chest pain” skip the AI entirely and get one clear instruction.",
+    "f3Ex": "“My chest hurts” → Call 108 right now.",
+    "f4Title": "Any Indian language",
+    "f4Body": "Speak Hindi, Tamil, Bengali, Punjabi or Hinglish. Replies come back in your language and your script.",
+    "f5Title": "A card for the pharmacy",
+    "f5Body": "Each medicine, when to take it, before or after food, and for how many days — in one simple list.",
+    "f6Title": "Private by design",
+    "f6Body": "Nothing is saved to disk. Your session disappears after 24 hours, or instantly when you say “delete my data”."
+  },
+  "footer": {
+    "credit": "Built for Bharat · India Runs on Voice hackathon (Scaler × Wispr Flow)",
+    "disclaimer": "Not medical advice. Nuskha repeats only what your doctor said."
+  },
+  "whatsapp": {
+    "title": "Coming soon on WhatsApp",
+    "reason": "Patient data needs a verified WhatsApp Business sender — not a shared sandbox number.",
+    "cta": "Try the web chat →"
+  }
+}

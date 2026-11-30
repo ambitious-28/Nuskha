@@ -1,0 +1,117 @@
+{
+  "inputSha256": "871fcf3227bc5cb00a2ef80740dbe8f48b6b8aa60752dbe001832be7edf0af9a",
+  "messageType": "consultation",
+  "transcript": "Doctor: Haan ji bataiye kya problem hai?\nPatient: Humko teen din se bukhar hai aur gale mein bhi dard ho raha hai.\nDoctor: Achha, muh kholiye.\nPatient: Haan kholi.\nDoctor: Gala infected hai. Main Augmentin 625 likh rahi hoon, twice a day after food paanch din. Bari safed goli hai aur Pan-D bhi, once daily subah breakfast se pehle paanch din. Bukhar ke liye Dolo 650, SOS jab bukhar ho tabhi. Din mein teen se zyada nahi. Aapko koi aur problem hai?\nPatient: Aur sugar bhi hai.\nDoctor: Thik hai, sugar ki dawai jaise chal rahi hai waise chalne dijiye. Teekha aur thanda mat khaiye. Agar teen din mein bukhar nahi utarta ya saans lene mein dikkat ho, toh turant wapas aaiye. Paanch din baad follow up ke liye aana.\nPatient: Thik.",
+  "detectedLanguage": "hi",
+  "instructions": {
+    "medicines": [
+      {
+        "name": "Augmentin 625",
+        "spoken_as": "Augmentin 625",
+        "description": "bari safed goli",
+        "dose": null,
+        "times_per_day": 2,
+        "timing": [],
+        "food": "after",
+        "days": 5,
+        "when_needed": false,
+        "notes": null,
+        "source_quote": "Main Augmentin 625 likh rahi hoon, twice a day after food paanch din. Bari safed goli hai",
+        "confidence": "high",
+        "notes_en": null,
+        "aliases": [
+          "ऑगमेंटिन",
+          "ऑग्मेंटिन",
+          "अगमेंटिन",
+          "augmentine"
+        ]
+      },
+      {
+        "name": "Pan D",
+        "spoken_as": "Pan-D",
+        "description": null,
+        "dose": null,
+        "times_per_day": 1,
+        "timing": [
+          "morning"
+        ],
+        "food": "before",
+        "days": 5,
+        "when_needed": false,
+        "notes": null,
+        "source_quote": "Pan-D bhi, once daily subah breakfast se pehle paanch din.",
+        "confidence": "high",
+        "notes_en": null,
+        "aliases": [
+          "पैन डी",
+          "पेन डी",
+          "पैनडी",
+          "pan-d",
+          "pand"
+        ]
+      },
+      {
+        "name": "Dolo 650",
+        "spoken_as": "Dolo 650",
+        "description": null,
+        "dose": null,
+        "times_per_day": null,
+        "timing": [],
+        "food": null,
+        "days": null,
+        "when_needed": true,
+        "notes": "din mein teen se zyada nahi",
+        "source_quote": "Bukhar ke liye Dolo 650, SOS jab bukhar ho tabhi. Din mein teen se zyada nahi.",
+        "confidence": "high",
+        "notes_en": "Not more than three in a day",
+        "aliases": [
+          "डोलो"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Teekha aur thanda mat khaiye",
+        "source_quote": "Teekha aur thanda mat khaiye.",
+        "text_en": "Do not eat spicy and cold things."
+      }
+    ],
+    "warning_signs": [
+      {
+        "text": "Agar teen din mein bukhar nahi utarta ya saans lene mein dikkat ho, toh turant wapas aaiye",
+        "source_quote": "Agar teen din mein bukhar nahi utarta ya saans lene mein dikkat ho, toh turant wapas aaiye.",
+        "text_en": "If the fever does not go down in three days or if there is difficulty in breathing, come back immediately."
+      }
+    ],
+    "follow_up": {
+      "when": "paanch din baad",
+      "source_quote": "Paanch din baad follow up ke liye aana.",
+      "days_from_today": 5,
+      "date": "2026-12-05",
+      "when_en": "after five days"
+    },
+    "other_instructions": [
+      {
+        "text": "Sugar ki dawai jaise chal rahi hai waise chalne dijiye",
+        "source_quote": "sugar ki dawai jaise chal rahi hai waise chalne dijiye."
+      }
+    ],
+    "unclear": []
+  },
+  "explanation": {
+    "language": "hi",
+    "script": "Doctor ne bola — Augmentin 625, jo ki bari safed goli hai, din mein do baar, khaane ke baad, paanch din. Pan-D, roz subah breakfast se pehle, paanch din. Dolo 650 sirf bukhar hone par, din mein teen se zyada nahi. Sugar ki dawai jaise chal rahi hai waise chalne dijiye. Teekha aur thanda mat khaiye. Agar teen din mein bukhar nahi utarta ya saans lene mein dikkat ho, toh turant wapas aaiye. Paanch din baad follow up ke liye aana hai. Dawai lene ke baad patte ki photo bhejiye, main mila doonga. Kuch poochna ho toh mic dabakar boliye.",
+    "audioUrl": "/audio/hi/sample-explanation.mp3"
+  },
+  "card": {
+    "lines": [
+      "Augmentin 625 · 🍽️➡️ khaane ke baad · 🗓️ 5 din",
+      "☀️ Pan D · 🍽️⬅️ khaane se pehle · 🗓️ 5 din",
+      "Dolo 650 · 🤒 zaroorat par · din mein teen se zyada nahi",
+      "📝 Sugar ki dawai jaise chal rahi hai waise chalne dijiye"
+    ],
+    "follow_up_line": "📅 Dobara dikhana: {date} (5 din baad)"
+  },
+  "needsRetry": false,
+  "source": "sample"
+}

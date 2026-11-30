@@ -1,0 +1,16 @@
+{
+  "hi":  { "name": "Hindi",     "nativeName": "हिंदी",     "ttsCode": "hi-IN", "speechRecognitionCode": "hi-IN", "fallback": null },
+  "en":  { "name": "English",   "nativeName": "English",   "ttsCode": "en-IN", "speechRecognitionCode": "en-IN", "fallback": null },
+  "bn":  { "name": "Bengali",   "nativeName": "বাংলা",      "ttsCode": "bn-IN", "speechRecognitionCode": "bn-IN", "fallback": null },
+  "ta":  { "name": "Tamil",     "nativeName": "தமிழ்",      "ttsCode": "ta-IN", "speechRecognitionCode": "ta-IN", "fallback": null },
+  "te":  { "name": "Telugu",    "nativeName": "తెలుగు",     "ttsCode": "te-IN", "speechRecognitionCode": "te-IN", "fallback": null },
+  "kn":  { "name": "Kannada",   "nativeName": "ಕನ್ನಡ",      "ttsCode": "kn-IN", "speechRecognitionCode": "kn-IN", "fallback": null },
+  "ml":  { "name": "Malayalam", "nativeName": "മലയാളം",     "ttsCode": "ml-IN", "speechRecognitionCode": "ml-IN", "fallback": null },
+  "mr":  { "name": "Marathi",   "nativeName": "मराठी",      "ttsCode": "mr-IN", "speechRecognitionCode": "mr-IN", "fallback": null },
+  "gu":  { "name": "Gujarati",  "nativeName": "ગુજરાતી",    "ttsCode": "gu-IN", "speechRecognitionCode": "gu-IN", "fallback": null },
+  "pa":  { "name": "Punjabi",   "nativeName": "ਪੰਜਾਬੀ",     "ttsCode": "pa-IN", "speechRecognitionCode": "pa-IN", "fallback": null },
+  "or":  { "name": "Odia",      "nativeName": "ଓଡ଼ିଆ",      "ttsCode": "od-IN", "speechRecognitionCode": "or-IN", "fallback": null },
+  "bho": { "name": "Bhojpuri",  "nativeName": "भोजपुरी",    "ttsCode": "hi-IN", "speechRecognitionCode": "hi-IN", "fallback": "hi" },
+  "mai": { "name": "Maithili",  "nativeName": "मैथिली",     "ttsCode": "hi-IN", "speechRecognitionCode": "hi-IN", "fallback": "hi" },
+  "ur":  { "name": "Urdu",      "nativeName": "اردو",       "ttsCode": "hi-IN", "speechRecognitionCode": "ur-IN", "fallback": "hi" }
+}

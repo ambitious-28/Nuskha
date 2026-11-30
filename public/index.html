@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#13204B">
+  <title>Nuskha — your prescription, spoken in your language</title>
+  <meta name="description" content="Record your doctor's consultation. Nuskha turns it into a voice note in your language, checks your medicines and answers your questions by voice.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/landing.css">
+</head>
+<body>
+  <div class="bg-blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="/" aria-label="Nuskha home">
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" d="M6 3v6a5 5 0 0 0 10 0V3M11 14v2a4 4 0 0 0 8 0v-2"/><circle cx="19" cy="12" r="2" fill="#fff"/></svg></span>
+      <span class="wordmark">Nuskha</span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a class="chat-link" href="/chat" data-chat-link data-i18n="nav.chat">Open web chat</a>
+    </nav>
+    <div class="lang">
+      <button class="lang-btn" id="langBtn" type="button" aria-haspopup="menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.7 15.7 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.81 2h2.95c.32 1.25.78 2.45 1.38 3.56A8 8 0 0 1 5.07 16zm2.95-8H5.07a8 8 0 0 1 4.33-3.56A15.7 15.7 0 0 0 8.02 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg>
+        <span id="langLabel">English</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M7 10l5 5 5-5z"/></svg>
+      </button>
+      <div class="lang-menu" id="langMenu" role="menu" hidden></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="pulse-dot"></span><span data-i18n="hero.eyebrow">India Runs on Voice · Healthcare</span></p>
+        <h1><span class="name">Nuskha</span><span class="tagline" data-i18n="hero.title">Your prescription, spoken in your language.</span></h1>
+        <p class="sub" data-i18n="hero.sub">Record your doctor's consultation. Nuskha turns it into a voice note in your language, checks the medicines you bought, and answers your questions — using only what your doctor said.</p>
+        <div class="ctas">
+          <a class="btn primary" href="/chat" data-chat-link data-i18n="hero.cta">Try it now →</a>
+          <button class="btn ghost" id="waBtn" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.2 1.2z"/></svg><span data-i18n="hero.whatsapp">Try on WhatsApp</span></button>
+        </div>
+        <p class="note" data-i18n="hero.note">No app, no sign-up. Works in Chrome or Edge with your microphone.</p>
+      </div>
+
+      <div class="phone-wrap reveal" aria-hidden="true">
+        <div class="phone">
+          <div class="pm-header"><span class="pm-avatar"></span><div><b>Nuskha</b><small data-i18n="phone.status">voice assistant · online</small></div></div>
+          <div class="pm-body" id="mock">
+            <div class="pm-msg out m1"><span class="pm-play">▶</span><span class="pm-wave"></span><span class="pm-time">🎙️ 1:12</span></div>
+            <div class="pm-msg in typing m2"><i></i><i></i><i></i></div>
+            <div class="pm-msg in m3"><span class="pm-play">▶</span><span class="pm-wave"></span><span class="pm-time">0:38</span><p data-i18n="phone.explain">Doctor said — Augmentin 625, twice a day, after food, for 5 days…</p></div>
+            <div class="pm-msg in card m4"><b data-i18n="phone.cardTitle">Your medicines 💊</b><p data-i18n="phone.cardLine">Augmentin 625 · after food · 5 days</p></div>
+          </div>
+        </div>
+        <div class="float-chip c1">🗣️ हिंदी · தமிழ் · বাংলা · ਪੰਜਾਬੀ</div>
+        <div class="float-chip c2">✓ <span data-i18n="phone.chip">Only the doctor's words</span></div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="how" id="how">
+      <div class="section-head reveal">
+        <h2 data-i18n="how.title">How it works</h2>
+        <p data-i18n="how.sub">Everything happens in a chat, by voice. Nothing to install, nothing to type.</p>
+      </div>
+      <ol class="steps" id="steps">
+        <li class="track" aria-hidden="true"></li>
+        <li class="progress" id="stepsProgress" aria-hidden="true"></li>
+        <li class="step reveal">
+          <span class="num">1</span>
+          <div class="step-copy"><h3 data-i18n="how.s1Title">Record the doctor</h3><p data-i18n="how.s1Body">With the doctor's permission, record the consultation as one voice message. Ask them to say the medicine names out loud.</p></div>
+          <div class="mini-chat">
+            <div class="mc in" data-i18n="how.s1Chat">Hello! With the doctor's permission, record what they say.</div>
+            <div class="mc out voice"><span class="wave"></span><small>1:12</small></div>
+          </div>
+        </li>
+        <li class="step reveal">
+          <span class="num">2</span>
+          <div class="step-copy"><h3 data-i18n="how.s2Title">Hear it in your language</h3><p data-i18n="how.s2Body">A voice note under a minute, one medicine at a time, plus a simple list you can show at the pharmacy.</p></div>
+          <div class="mini-chat">
+            <div class="mc in voice"><span class="wave"></span><small>0:42</small></div>
+            <div class="mc in list"><span>☀️🌙 <b data-i18n="how.s2Line1">Augmentin 625 · after food · 5 days</b></span><span>☀️ <b data-i18n="how.s2Line2">Pan D · before food · 5 days</b></span></div>
+          </div>
+        </li>
+        <li class="step reveal">
+          <span class="num">3</span>
+          <div class="step-copy"><h3 data-i18n="how.s3Title">Check your medicines, ask anything</h3><p data-i18n="how.s3Body">Send a photo of the strips you bought to check they match. Ask a question by voice and the answer quotes your doctor.</p></div>
+          <div class="mini-chat">
+            <div class="mc out">🎙️ <span data-i18n="how.s3Question">Is the big tablet before or after food?</span></div>
+            <div class="mc in" data-i18n="how.s3Answer">The doctor said: take Augmentin after food.</div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+      <div class="section-head reveal">
+        <h2 data-i18n="features.title">Built to be trusted</h2>
+        <p data-i18n="features.sub">Nuskha is a voice for your doctor's own words — not a doctor.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature reveal accent-green"><div class="ficon">🛡️</div><h3 data-i18n="features.f1Title">It never guesses</h3><p data-i18n="features.f1Body">Every answer must match something the doctor actually said.</p><blockquote data-i18n="features.f1Ex">“Can I stop the medicine?” → The doctor didn't say this. Please ask your doctor or pharmacist.</blockquote></article>
+        <article class="feature reveal accent-amber"><div class="ficon">📷</div><h3 data-i18n="features.f2Title">Checks your medicines</h3><p data-i18n="features.f2Body">Send a photo of the strips. Anything the doctor didn't prescribe is flagged before it's taken.</p><blockquote data-i18n="features.f2Ex">📷 A strip the doctor never mentioned → Please confirm with the pharmacist.</blockquote></article>
+        <article class="feature reveal accent-red"><div class="ficon">🚨</div><h3 data-i18n="features.f3Title">Emergency first</h3><p data-i18n="features.f3Body">Words like “chest pain” skip the AI entirely and get one clear instruction.</p><blockquote data-i18n="features.f3Ex">“My chest hurts” → Call 108 right now.</blockquote></article>
+        <article class="feature reveal"><div class="ficon">🗣️</div><h3 data-i18n="features.f4Title">Any Indian language</h3><p data-i18n="features.f4Body">Speak Hindi, Tamil, Bengali, Punjabi or Hinglish. Replies come back in your language and your script.</p></article>
+        <article class="feature reveal"><div class="ficon">💊</div><h3 data-i18n="features.f5Title">A card for the pharmacy</h3><p data-i18n="features.f5Body">Each medicine, when to take it, before or after food, and for how many days — in one simple list.</p></article>
+        <article class="feature reveal"><div class="ficon">🔒</div><h3 data-i18n="features.f6Title">Private by design</h3><p data-i18n="features.f6Body">Nothing is saved to disk. Your session disappears after 24 hours, or instantly when you say “delete my data”.</p></article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="reveal">
+    <p class="foot-brand"><span class="foot-logo">Nuskha</span><span data-i18n="footer.credit">Built for Bharat · India Runs on Voice hackathon (Scaler × Wispr Flow)</span></p>
+    <p class="disclaimer"><span aria-hidden="true">⚕️</span> <span data-i18n="footer.disclaimer">Not medical advice. Nuskha repeats only what your doctor said.</span></p>
+  </footer>
+
+  <!-- WhatsApp: coming soon -->
+  <div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+  <section class="sheet" id="waSheet" role="dialog" aria-modal="true" aria-labelledby="waTitle" hidden>
+    <button class="close" id="waClose" type="button" aria-label="Close">✕</button>
+    <div class="soon-icon" aria-hidden="true">🔒</div>
+    <h2 id="waTitle" data-i18n="whatsapp.title">Coming soon on WhatsApp</h2>
+    <p data-i18n="whatsapp.reason">Patient data needs a verified WhatsApp Business sender — not a shared sandbox number.</p>
+    <a class="btn primary wide" href="/chat" data-chat-link data-i18n="whatsapp.cta">Try the web chat →</a>
+  </section>
+
+  <script type="module" src="/js/landing.js"></script>
+</body>
+</html>
